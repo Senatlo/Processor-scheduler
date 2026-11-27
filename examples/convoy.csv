@@ -1,0 +1,9 @@
+# cpu-scheduling-simulator scenario
+# format_version=1
+# name=Convoy effect
+# quantum=2
+process_id,arrival_time,burst_time
+L,0,8
+A,0,1
+B,0,1
+C,0,1

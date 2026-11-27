@@ -1,0 +1,30 @@
+# Documentation remains local and is never uploaded to the remote repository.
+/docs/
+
+# AI assistant configuration remains local and is never uploaded.
+/AGENTS.md
+/CLAUDE.md
+
+# Build outputs (DEL-02 §2)
+/build/
+/dist/
+*.class
+*.tmp
+
+# Runtime data created by the application (DES-05 §2); it can hold users' scenarios and history
+/data/
+/.scratch/
+
+# Generated documentation outputs; regenerate them with docs/publishing/tools (docs/publishing/README.md)
+/docs/published/
+/docs/publishing/quality/
+/docs/publishing/source-map.csv
+/docs/publishing/diagrams/rendered/contact-sheet*.png
+
+# Editor, Word and Python leftovers
+~$*
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.iml

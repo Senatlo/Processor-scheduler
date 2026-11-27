@@ -1,0 +1,5 @@
+# Bash needs LF line endings in its scripts, whatever core.autocrlf is set to.
+*.sh text eol=lf
+
+# Raw test evidence must stay byte-identical (QA-05-EV); never convert its line endings.
+docs/04-quality/evidence/** -text

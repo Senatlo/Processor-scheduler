@@ -1,0 +1,6 @@
+# cpu-scheduling-simulator scenario
+# format_version=1
+# name=Increment a memory value
+# quantum=2
+process_id,arrival_time,burst_time
+P1,0,3
